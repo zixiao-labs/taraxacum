@@ -18,9 +18,6 @@
       }
     }
   },
-  "bin": {
-    "taraxacum": "./dist/cli.js"
-  },
   "files": [
     "dist"
   ],
