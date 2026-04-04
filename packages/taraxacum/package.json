@@ -36,11 +36,11 @@
     "clean": "rimraf dist *.tsbuildinfo"
   },
   "dependencies": {
-    "@taraxacum/build": "workspace:*",
-    "@taraxacum/core": "workspace:*",
-    "@taraxacum/router": "workspace:*",
-    "@taraxacum/server": "workspace:*",
-    "@taraxacum/store": "workspace:*"
+    "@taraxacum-webinfra/build": "workspace:*",
+    "@taraxacum-webinfra/core": "workspace:*",
+    "@taraxacum-webinfra/router": "workspace:*",
+    "@taraxacum-webinfra/server": "workspace:*",
+    "@taraxacum-webinfra/store": "workspace:*"
   },
   "peerDependencies": {
     "vue": ">=3.5.0"

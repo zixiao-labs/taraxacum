@@ -5,7 +5,7 @@
     "rootDir": "./src",
     "tsBuildInfoFile": "./dist/.tsbuildinfo",
     "paths": {
-      "@taraxacum/core": ["../core/src/index.ts"]
+      "@taraxacum-webinfra/core": ["../core/src/index.ts"]
     }
   },
   "include": ["src/**/*"],

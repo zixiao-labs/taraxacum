@@ -1,5 +1,5 @@
 {
-  "name": "@taraxacum/server",
+  "name": "@taraxacum-webinfra/server",
   "version": "0.0.0",
   "description": "Taraxacum server-side rendering and API routes powered by Nitro",
   "type": "module",
@@ -29,9 +29,9 @@
     "clean": "rimraf dist *.tsbuildinfo"
   },
   "dependencies": {
-    "@taraxacum/core": "workspace:*",
-    "@taraxacum/router": "workspace:*",
-    "@taraxacum/store": "workspace:*"
+    "@taraxacum-webinfra/core": "workspace:*",
+    "@taraxacum-webinfra/router": "workspace:*",
+    "@taraxacum-webinfra/store": "workspace:*"
   },
   "peerDependencies": {
     "vue": ">=3.5.0"

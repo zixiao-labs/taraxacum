@@ -1,5 +1,5 @@
 /**
- * @taraxacum/store
+ * @taraxacum-webinfra/store
  *
  * Reactive state management for Taraxacum applications.
  * Deeply integrated with Alien Signals for optimal performance.
@@ -8,7 +8,7 @@
  * Full implementation in Phase 3.
  */
 
-import type { TaraxacumApp, TaraxacumPlugin } from '@taraxacum/core'
+import type { TaraxacumApp, TaraxacumPlugin } from '@taraxacum-webinfra/core'
 
 // ─── Public Type Contracts ────────────────────────────────────────────────────
 
@@ -42,7 +42,7 @@ export interface StoreOptions {
  *
  * @example
  * ```ts
- * import { defineStore } from '@taraxacum/store'
+ * import { defineStore } from '@taraxacum-webinfra/store'
  * import { ref, computed } from 'vue'
  *
  * export const useCounterStore = defineStore('counter', () => {

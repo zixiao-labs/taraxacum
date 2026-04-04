@@ -1,5 +1,5 @@
 {
-  "name": "@taraxacum/core",
+  "name": "@taraxacum-webinfra/core",
   "version": "0.0.0",
   "description": "Taraxacum core runtime — Vue 3.6+, Vapor Mode, Alien Signals",
   "type": "module",

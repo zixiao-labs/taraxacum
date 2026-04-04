@@ -1,5 +1,5 @@
 /**
- * @taraxacum/build
+ * @taraxacum-webinfra/build
  *
  * Vite 6 + Rolldown based build toolchain for Taraxacum applications.
  * Provides dev server, production build, and CLI tools.
@@ -8,7 +8,7 @@
  * Full implementation in Phase 5.
  */
 
-import type { ServerOptions } from '@taraxacum/server'
+import type { ServerOptions } from '@taraxacum-webinfra/server'
 
 // ─── Public Type Contracts ────────────────────────────────────────────────────
 
@@ -44,7 +44,7 @@ export interface BuildOptions {
   sourcemap?: boolean | 'inline' | 'hidden'
   /** Minify output */
   minify?: boolean | 'esbuild' | 'terser'
-  /** Server-side options forwarded to @taraxacum/server */
+  /** Server-side options forwarded to @taraxacum-webinfra/server */
   server?: ServerOptions
 }
 
@@ -66,7 +66,7 @@ export interface TaraxacumVitePluginOptions {
  * @example
  * ```ts
  * // vite.config.ts
- * import { createBuildConfig } from '@taraxacum/build'
+ * import { createBuildConfig } from '@taraxacum-webinfra/build'
  * export default createBuildConfig()
  * ```
  *

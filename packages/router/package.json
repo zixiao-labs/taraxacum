@@ -1,5 +1,5 @@
 {
-  "name": "@taraxacum/router",
+  "name": "@taraxacum-webinfra/router",
   "version": "0.0.0",
   "description": "Taraxacum file-system router with type-safe routes",
   "type": "module",
@@ -29,7 +29,7 @@
     "clean": "rimraf dist *.tsbuildinfo"
   },
   "dependencies": {
-    "@taraxacum/core": "workspace:*"
+    "@taraxacum-webinfra/core": "workspace:*"
   },
   "peerDependencies": {
     "vue": ">=3.5.0",

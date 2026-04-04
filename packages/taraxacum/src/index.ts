@@ -2,7 +2,7 @@
  * taraxacum
  *
  * Top-level integration package. Re-exports the public API of all
- * @taraxacum/* sub-packages for convenient single-package imports.
+ * @taraxacum-webinfra/* sub-packages for convenient single-package imports.
  *
  * Phase 0: Re-export surface.
  */
@@ -16,7 +16,7 @@ export {
   type TaraxacumPlugin,
   type CreateAppOptions,
   type CreateSSRAppOptions,
-} from '@taraxacum/core'
+} from '@taraxacum-webinfra/core'
 
 // Router
 export {
@@ -25,10 +25,10 @@ export {
   type RouteRecord,
   type RouteMeta,
   type TaraxacumRouter,
-} from '@taraxacum/router'
+} from '@taraxacum-webinfra/router'
 
 // Store
-export { defineStore, type Store, type StoreOptions } from '@taraxacum/store'
+export { defineStore, type Store, type StoreOptions } from '@taraxacum-webinfra/store'
 
 // Server
 export {
@@ -36,7 +36,7 @@ export {
   type ServerOptions,
   type NitroOptions,
   type TaraxacumServer,
-} from '@taraxacum/server'
+} from '@taraxacum-webinfra/server'
 
 // Build
 export {
@@ -44,4 +44,4 @@ export {
   type BuildOptions,
   type DevOptions,
   type TaraxacumVitePluginOptions,
-} from '@taraxacum/build'
+} from '@taraxacum-webinfra/build'

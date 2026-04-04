@@ -1,5 +1,5 @@
 /**
- * @taraxacum/server
+ * @taraxacum-webinfra/server
  *
  * Server-side rendering (SSR), static site generation (SSG), and API routes
  * for Taraxacum applications. Powered by Nitro.
@@ -8,9 +8,9 @@
  * Full implementation in Phase 4.
  */
 
-import type { TaraxacumApp, TaraxacumPlugin } from '@taraxacum/core'
-import type { RouterOptions } from '@taraxacum/router'
-import type { StoreOptions } from '@taraxacum/store'
+import type { TaraxacumApp, TaraxacumPlugin } from '@taraxacum-webinfra/core'
+import type { RouterOptions } from '@taraxacum-webinfra/router'
+import type { StoreOptions } from '@taraxacum-webinfra/store'
 
 // ─── Public Type Contracts ────────────────────────────────────────────────────
 
@@ -33,9 +33,9 @@ export interface NitroOptions {
 export interface ServerOptions {
   /** Nitro engine configuration */
   nitro?: NitroOptions
-  /** Router options passed to @taraxacum/router */
+  /** Router options passed to @taraxacum-webinfra/router */
   router?: RouterOptions
-  /** Store options passed to @taraxacum/store */
+  /** Store options passed to @taraxacum-webinfra/store */
   store?: StoreOptions
   /**
    * Rendering mode.
@@ -61,8 +61,8 @@ export interface TaraxacumServer extends TaraxacumPlugin {
  *
  * @example
  * ```ts
- * import { createSSRApp } from '@taraxacum/core'
- * import { createServer } from '@taraxacum/server'
+ * import { createSSRApp } from '@taraxacum-webinfra/core'
+ * import { createServer } from '@taraxacum-webinfra/server'
  *
  * const app = createSSRApp()
  * app.use(createServer({ mode: 'ssr' }))

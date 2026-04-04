@@ -1,5 +1,5 @@
 /**
- * @taraxacum/core
+ * @taraxacum-webinfra/core
  *
  * Runtime core for the Taraxacum framework.
  * Provides application creation, plugin infrastructure, and the foundational
@@ -67,7 +67,7 @@ export interface CreateSSRAppOptions extends CreateAppOptions {
  *
  * @example
  * ```ts
- * import { createApp } from '@taraxacum/core'
+ * import { createApp } from '@taraxacum-webinfra/core'
  * const app = createApp({ vapor: true })
  * app.mount('#app')
  * ```
@@ -83,7 +83,7 @@ export function createApp(_options?: CreateAppOptions): TaraxacumApp {
  *
  * @example
  * ```ts
- * import { createSSRApp } from '@taraxacum/core'
+ * import { createSSRApp } from '@taraxacum-webinfra/core'
  * const app = createSSRApp({ hydration: 'full' })
  * ```
  *

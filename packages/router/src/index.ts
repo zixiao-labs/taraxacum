@@ -1,5 +1,5 @@
 /**
- * @taraxacum/router
+ * @taraxacum-webinfra/router
  *
  * File-system based routing for Taraxacum applications.
  * Built on vue-router with compile-time route generation via unplugin-vue-router.
@@ -8,7 +8,7 @@
  * Full implementation in Phase 2.
  */
 
-import type { TaraxacumApp, TaraxacumPlugin } from '@taraxacum/core'
+import type { TaraxacumApp, TaraxacumPlugin } from '@taraxacum-webinfra/core'
 
 // ─── Public Type Contracts ────────────────────────────────────────────────────
 
@@ -78,8 +78,8 @@ export interface TaraxacumRouter extends TaraxacumPlugin {
  *
  * @example
  * ```ts
- * import { createApp } from '@taraxacum/core'
- * import { createRouter } from '@taraxacum/router'
+ * import { createApp } from '@taraxacum-webinfra/core'
+ * import { createRouter } from '@taraxacum-webinfra/router'
  *
  * const app = createApp()
  * app.use(createRouter({ history: 'history' }))

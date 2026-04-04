@@ -47,16 +47,16 @@ importers:
 
   packages/build:
     dependencies:
-      '@taraxacum/core':
+      '@taraxacum-webinfra/core':
         specifier: workspace:*
         version: link:../core
-      '@taraxacum/router':
+      '@taraxacum-webinfra/router':
         specifier: workspace:*
         version: link:../router
-      '@taraxacum/server':
+      '@taraxacum-webinfra/server':
         specifier: workspace:*
         version: link:../server
-      '@taraxacum/store':
+      '@taraxacum-webinfra/store':
         specifier: workspace:*
         version: link:../store
     devDependencies:
@@ -84,7 +84,7 @@ importers:
 
   packages/router:
     dependencies:
-      '@taraxacum/core':
+      '@taraxacum-webinfra/core':
         specifier: workspace:*
         version: link:../core
     devDependencies:
@@ -103,13 +103,13 @@ importers:
 
   packages/server:
     dependencies:
-      '@taraxacum/core':
+      '@taraxacum-webinfra/core':
         specifier: workspace:*
         version: link:../core
-      '@taraxacum/router':
+      '@taraxacum-webinfra/router':
         specifier: workspace:*
         version: link:../router
-      '@taraxacum/store':
+      '@taraxacum-webinfra/store':
         specifier: workspace:*
         version: link:../store
     devDependencies:
@@ -125,7 +125,7 @@ importers:
 
   packages/store:
     dependencies:
-      '@taraxacum/core':
+      '@taraxacum-webinfra/core':
         specifier: workspace:*
         version: link:../core
     devDependencies:
@@ -141,19 +141,19 @@ importers:
 
   packages/taraxacum:
     dependencies:
-      '@taraxacum/build':
+      '@taraxacum-webinfra/build':
         specifier: workspace:*
         version: link:../build
-      '@taraxacum/core':
+      '@taraxacum-webinfra/core':
         specifier: workspace:*
         version: link:../core
-      '@taraxacum/router':
+      '@taraxacum-webinfra/router':
         specifier: workspace:*
         version: link:../router
-      '@taraxacum/server':
+      '@taraxacum-webinfra/server':
         specifier: workspace:*
         version: link:../server
-      '@taraxacum/store':
+      '@taraxacum-webinfra/store':
         specifier: workspace:*
         version: link:../store
     devDependencies:

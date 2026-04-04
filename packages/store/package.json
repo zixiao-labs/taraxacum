@@ -1,5 +1,5 @@
 {
-  "name": "@taraxacum/store",
+  "name": "@taraxacum-webinfra/store",
   "version": "0.0.0",
   "description": "Taraxacum reactive state management built on Alien Signals",
   "type": "module",
@@ -29,7 +29,7 @@
     "clean": "rimraf dist *.tsbuildinfo"
   },
   "dependencies": {
-    "@taraxacum/core": "workspace:*"
+    "@taraxacum-webinfra/core": "workspace:*"
   },
   "peerDependencies": {
     "vue": ">=3.5.0"

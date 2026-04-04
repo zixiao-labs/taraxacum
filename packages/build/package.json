@@ -1,5 +1,5 @@
 {
-  "name": "@taraxacum/build",
+  "name": "@taraxacum-webinfra/build",
   "version": "0.0.0",
   "description": "Taraxacum build toolchain — Vite 6 + Rolldown integration and CLI",
   "type": "module",
@@ -29,10 +29,10 @@
     "clean": "rimraf dist *.tsbuildinfo"
   },
   "dependencies": {
-    "@taraxacum/core": "workspace:*",
-    "@taraxacum/router": "workspace:*",
-    "@taraxacum/server": "workspace:*",
-    "@taraxacum/store": "workspace:*"
+    "@taraxacum-webinfra/core": "workspace:*",
+    "@taraxacum-webinfra/router": "workspace:*",
+    "@taraxacum-webinfra/server": "workspace:*",
+    "@taraxacum-webinfra/store": "workspace:*"
   },
   "peerDependencies": {
     "vite": ">=6.0.0"
