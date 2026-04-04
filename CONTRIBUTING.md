@@ -46,11 +46,11 @@ pnpm clean
 
 ```
 packages/
-├── core/        @taraxacum/core      — Vue 3.6+ runtime, Vapor Mode, Alien Signals
-├── router/      @taraxacum/router    — File-system routing
-├── store/       @taraxacum/store     — Reactive state management
-├── server/      @taraxacum/server    — SSR/SSG, API routes (Nitro)
-├── build/       @taraxacum/build     — Vite 6 + Rolldown build toolchain
+├── core/        @taraxacum-webinfra/core      — Vue 3.6+ runtime, Vapor Mode, Alien Signals
+├── router/      @taraxacum-webinfra/router    — File-system routing
+├── store/       @taraxacum-webinfra/store     — Reactive state management
+├── server/      @taraxacum-webinfra/server    — SSR/SSG, API routes (Nitro)
+├── build/       @taraxacum-webinfra/build     — Vite 6 + Rolldown build toolchain
 └── taraxacum/   taraxacum            — Top-level integration package
 ```
 
