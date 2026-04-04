@@ -1,0 +1,44 @@
+{
+  "name": "@taraxacum-webinfra/server",
+  "version": "0.0.0",
+  "description": "Taraxacum server-side rendering and API routes powered by Nitro",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "tsc --build --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "clean": "rimraf dist *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@taraxacum-webinfra/core": "workspace:*",
+    "@taraxacum-webinfra/router": "workspace:*",
+    "@taraxacum-webinfra/store": "workspace:*"
+  },
+  "peerDependencies": {
+    "vue": ">=3.5.0"
+  },
+  "devDependencies": {
+    "rimraf": "^5.0.0",
+    "vitest": "^2.0.0",
+    "vue": "^3.5.0"
+  }
+}

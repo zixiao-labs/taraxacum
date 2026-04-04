@@ -1,0 +1,45 @@
+{
+  "name": "@taraxacum-webinfra/build",
+  "version": "0.0.0",
+  "description": "Taraxacum build toolchain — Vite 6 + Rolldown integration and CLI",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc --build",
+    "dev": "tsc --build --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "clean": "rimraf dist *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@taraxacum-webinfra/core": "workspace:*",
+    "@taraxacum-webinfra/router": "workspace:*",
+    "@taraxacum-webinfra/server": "workspace:*",
+    "@taraxacum-webinfra/store": "workspace:*"
+  },
+  "peerDependencies": {
+    "vite": ">=6.0.0"
+  },
+  "devDependencies": {
+    "rimraf": "^5.0.0",
+    "vite": "^6.0.0",
+    "vitest": "^2.0.0"
+  }
+}

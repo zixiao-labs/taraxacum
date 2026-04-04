@@ -1,0 +1,22 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "tsBuildInfoFile": "./dist/.tsbuildinfo",
+    "paths": {
+      "@taraxacum-webinfra/core": ["../core/src/index.ts"],
+      "@taraxacum-webinfra/router": ["../router/src/index.ts"],
+      "@taraxacum-webinfra/store": ["../store/src/index.ts"],
+      "@taraxacum-webinfra/server": ["../server/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"],
+  "references": [
+    { "path": "../core" },
+    { "path": "../router" },
+    { "path": "../store" },
+    { "path": "../server" }
+  ]
+}
