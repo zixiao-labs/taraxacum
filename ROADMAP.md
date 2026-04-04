@@ -20,13 +20,13 @@ Taraxacum 是一个基于 Vue 3.6+ 的全栈框架，采用 Vapor Mode 和 Alien
 
 ### 技术栈
 
-| 模块     | 技术选型                    |
-| -------- | --------------------------- |
-| 运行时   | Vue 3.6+ with Vapor Mode   |
-| 构建工具 | Vite 6 + Rolldown          |
-| 路由系统 | 基于 unplugin-vue-router    |
-| 状态管理 | 基于 Alien Signals          |
-| 服务端   | Nitro（Nuxt 同款）          |
+| 模块     | 技术选型                 |
+| -------- | ------------------------ |
+| 运行时   | Vue 3.6+ with Vapor Mode |
+| 构建工具 | Vite 6 + Rolldown        |
+| 路由系统 | 基于 unplugin-vue-router |
+| 状态管理 | 基于 Alien Signals       |
+| 服务端   | Nitro（Nuxt 同款）       |
 
 ---
 
@@ -106,15 +106,14 @@ Taraxacum 是一个基于 Vue 3.6+ 的全栈框架，采用 Vapor Mode 和 Alien
 
 ```ts
 // stores/counter.ts
-export const useCounterStore = defineStore(
-  'counter',
-  () => {
-    const count = ref(0)
-    const doubleCount = computed(() => count.value * 2)
-    function increment() { count.value++ }
-    return { count, doubleCount, increment }
+export const useCounterStore = defineStore('counter', () => {
+  const count = ref(0)
+  const doubleCount = computed(() => count.value * 2)
+  function increment() {
+    count.value++
   }
-)
+  return { count, doubleCount, increment }
+})
 ```
 
 #### 3.3 服务端状态同步
